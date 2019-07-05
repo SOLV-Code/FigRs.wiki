@@ -4,7 +4,7 @@ Here are some simple tricks that help with bringing R graphics into a collaborat
 
 R figures can be printed straight to a multi-page pdf file with the same dimensions as powerpoint slides. Once set up, this allows you to create hi-res presentations on the fly, for example in response to a request for changing one of the inputs in a simulation model. It also works for creating simple animations based on the same principle as the old flip-books. These pseudo-animations work on all browsers and operating systems, and are easy to share with end users (small file size, high resolution, common file type). Remember to use the same plot limits on each page to ensure seamless scrolling! (see illustration below)
 ```
-pdf("SampleSlides.pdf",width=11, height=8.5,onefile=TRUE)
+pdf("TricksForPlots_SampleSlides.pdf",width=11, height=8.5,onefile=TRUE)
 # insert all your plotting code here
 dev.off() # close the plotting device
 ```
