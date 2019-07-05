@@ -22,8 +22,4 @@ The plot argument *xpd = TRUE* or *xpd = NA* expands a plotting area beyond its 
 
 ### Illustration
 
-The following templates illustrate all 3 of these tricks combined:
-
-    Scatter plot changing over time
-    Bubble chart changing over time
-    Before-After/Control-Impact (BACI) experimental design
+TBI
