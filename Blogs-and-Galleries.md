@@ -6,3 +6,4 @@ We continue to rely on the following online resources for graphical inspiration 
 * [Nathan Yau's Flowing Data Blog](https://flowingdata.com/)
 * [David McCandless' Information is Beautiful Blog](https://informationisbeautiful.net/)
 * [Martin Theus' Statistical Graphics and More Blog](http://www.theusrus.de/blog/)
+* [Stephen Few's Perceptual Edge Blog and Design Examples](http://www.perceptualedge.com/examples.php)
