@@ -21,7 +21,7 @@ layout.show(3) # check the 3 panels
 The plot argument *xpd = TRUE* or *xpd = NA* expands a plotting area beyond its current boundaries. This lets you run point labels into the margins (xpd=TRUE) or visually connect two points in different panels (xpd=NA). For example, if you have two panels with the same range of years on the horizontal axis, then abline(v=c(1980, 1990, 2000, 2010), xpd=NA) will add lines across both panels to emphasize the start of each decade.
 
 ### Illustration
-Check out the result [here](https://github.com/SOLV-Code/FigRs/blob/master/Outputs/TricksForPlots_SampleSlides.pdf)
+Check out the result [here](https://www.dropbox.com/sh/vo6sd2975mmredg/AAA-fLjpcH0Ua0XUt9oHc3WWa?dl=0).
 
 ```
 # using the built-in airquality data set
