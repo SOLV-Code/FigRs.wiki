@@ -1,4 +1,4 @@
-Here are some simple tricks that help with bringing R graphics into a collaborative process. 
+Here are some simple tricks that help with bringing R graphics into a collaborative process. The illustration at the end combines all of them. Note that this page focuses on plotting tricks. For more general R code illustrations (e.g. data wrangling), check out (https://github.com/SOLV-Code/R-Snippets-For-Fish-Folks).
 
 ### Print to pdf slides
 
