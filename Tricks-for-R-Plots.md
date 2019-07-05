@@ -32,8 +32,10 @@ library(tidyverse)
 vars.list <- names(airquality)[1:4]
 
 # get common upper limits for y axis for each variable
-y.lims.lower <- unlist(airquality[,vars.list] %>% dplyr::summarize_all(funs(min),na.rm=TRUE))
-y.lims.upper <- unlist(airquality[,vars.list] %>% dplyr::summarize_all(funs(max),na.rm=TRUE))
+y.lims.lower <- unlist(airquality[,vars.list] %>% 
+                   dplyr::summarize_all(funs(min),na.rm=TRUE))
+y.lims.upper <- unlist(airquality[,vars.list] %>% 
+                   dplyr::summarize_all(funs(max),na.rm=TRUE))
 
 
 # start the pdf
@@ -53,8 +55,9 @@ data.month <- airquality %>% dplyr::filter(Month == month.plot)
 # plot 1 panel for each time series
 for(var.plot in vars.list){
   
-plot(data.month$Day,data.month[,var.plot],xlim=c(0,31),ylim=c(y.lims.lower[var.plot],y.lims.upper[var.plot]), bty = "n",
-      xlab= "Day", ylab= var.plot, bty="n", pch=19, col="red",type="o") 
+plot(data.month$Day,data.month[,var.plot],xlim=c(0,31),
+                 ylim=c(y.lims.lower[var.plot],y.lims.upper[var.plot]), bty = "n",
+                 xlab= "Day", ylab= var.plot, bty="n", pch=19, col="red",type="o") 
   
 if(var.plot == vars.list[4]){abline(v=c(7,12),col="darkblue",xpd=NA)}
     }
@@ -62,7 +65,8 @@ if(var.plot == vars.list[4]){abline(v=c(7,12),col="darkblue",xpd=NA)}
 # add some other plot
 par(pty="s") # square plot area
 plot(data.month[,3],data.month[,4], xlab= vars.list[3],ylab=vars.list[4],
-     pch=19,col="red", xlim = c(y.lims.lower[3],y.lims.upper[3]),ylim=c(y.lims.lower[4],y.lims.upper[4]))
+           pch=19,col="red", xlim = c(y.lims.lower[3],y.lims.upper[3]),
+          ylim=c(y.lims.lower[4],y.lims.upper[4]))
 par(pty="m") # reset plot area
 
 title(main=paste("Month", month.plot), outer=TRUE, cex=1.5, line=-2)
